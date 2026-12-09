@@ -1,10 +1,20 @@
 # Automation Portfolio
 
-I worked in agricultural commodity trading, where a lot of the day went into opening emails and files, copying data between them and sending the same kind of email again and again. These are the tools I built to take that work over. They are written in Python and Excel VBA and connect SAP, Excel and Outlook.
+I worked in agricultural commodity trading, where a lot of the day went into opening emails and files, copying data between them and sending the same kind of email again and again. These are the tools I built to take that work over. They are written in Python, Excel VBA and Google Apps Script and connect SAP, Excel, Outlook and Google Workspace.
 
 **Together they save about 45 hours a month.**
 
 Nándor Magyar · Malta · magyarnana97@gmail.com · [LinkedIn](https://www.linkedin.com/in/nandor-magyar-1997nm/)
+
+---
+
+## Invoice and bank reconciliation robot
+
+Google Apps Script · Cloudflare Workers · [Repository and documentation](https://github.com/NandesHungarian/invoice-automation-robot)
+
+Two family-run farming companies received invoices by email, on paper, from the invoicing service and through the bank, and nobody could see what had been paid. Now a robot collects all of it into one Google Sheet every hour, matches bank payments to invoices and sends a Monday email about anything overdue or missing. It runs on free tiers.
+
+![How the invoice robot works](https://raw.githubusercontent.com/NandesHungarian/invoice-automation-robot/main/docs/flow.svg)
 
 ---
 
